@@ -1,6 +1,6 @@
 # k-geometry-iges
 
-K1833 · 曲面文件交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1833 · 曲面文件交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 IGES 曲面文件交换解析，验证 S/G/D/P/T 分段顺序、识别 128 (有理 B 样条曲面) 与 144 (裁剪曲面) 实体并拒绝非法类型或断尾。
 
@@ -11,7 +11,7 @@ IGES 曲面文件交换解析，验证 S/G/D/P/T 分段顺序、识别 128 (有�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_iges;`：
 
 ```sh
-k add kense-labs/k-geometry-iges --version "^0.1.0"
+k add kense-labs/k-geometry-iges --version "^0.1.1"
 k lock
 k audit
 ```
