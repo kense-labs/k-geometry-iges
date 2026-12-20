@@ -1,4 +1,4 @@
-namespace core;
+namespace geometry_iges_core;
 
 import std;
 

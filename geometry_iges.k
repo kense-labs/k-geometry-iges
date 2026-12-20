@@ -1,7 +1,7 @@
 namespace geometry_iges;
 
 import std;
-import .internal.core;
+import .internal.geometry_iges_core;
 
 struct IgesSurface {
     ok:          bool = false,
@@ -30,7 +30,7 @@ fn read_surface(sections: const u8[:], entity_type: i64, u_deg: i64, v_deg: i64)
     if !has_g || !has_d || !has_p || !has_t {
         return IgesSurface { ok: false, rc: 1, .. };
     }
-    if !core::is_surface_type(entity_type) {
+    if !geometry_iges_core::is_surface_type(entity_type) {
         return IgesSurface { ok: false, rc: 2, .. };
     }
     if u_deg < 1 || u_deg > 7 || v_deg < 1 || v_deg > 7 {
