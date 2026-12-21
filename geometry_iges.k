@@ -11,14 +11,14 @@ struct IgesSurface {
     v_degree:    i64  = 0,
 }
 
-fn iges_diagnostic(rc: i64) -> const u8[:] {
+inline fn iges_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "incomplete_iges_sections"; }
     if rc == 2 { return "unsupported_iges_surface_type"; }
     return "invalid_surface_degree";
 }
 
-fn read_surface(sections: const u8[:], entity_type: i64, u_deg: i64, v_deg: i64) -> IgesSurface {
+inline fn read_surface(sections: const u8[:], entity_type: i64, u_deg: i64, v_deg: i64) -> IgesSurface {
     var has_g = false; var has_d = false; var has_p = false; var has_t = false;
     for i in 0..sections.len {
         let c = sections[i];
